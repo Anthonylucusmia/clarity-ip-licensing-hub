@@ -5,11 +5,6 @@ authors = []
 telemetry = false
 cache_dir = './.cache'
 requirements = []
-[contracts.ip-asset-registry]
-path = 'contracts/ip-asset-registry.clar'
-clarity_version = 3
-epoch = 3.1
-
 [contracts.royalty-settlement-manager]
 path = 'contracts/royalty-settlement-manager.clar'
 clarity_version = 3
